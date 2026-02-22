@@ -103,8 +103,8 @@ body{
     font-size: 30px;
     position: absolute;
     top: 0;
-    right: 30%;
-    left: 30%;
+    right: 40%;
+    left: 40%;
     padding: 18px;
 }
 
@@ -113,18 +113,18 @@ body{
     background-color: #00000030;
 }
 
-.sub {
+.donations {
     background-color: #3ba0ff;
     border:#00000000;
     font-size: 30px;
     position: absolute;
     top: 0;
     left: 0;
-    right: 70%;
+    right: 80%;
     padding: 18px;
 }
 
-.sub:hover {
+.donations:hover {
     background-color: rgb(50, 173, 255);
     color:#424242
 }
@@ -135,8 +135,8 @@ body{
     font-size: 30px;
     position: absolute;
     top: 0;
-    right: 0;
-    left: 70%;
+    right: 20%;
+    left: 60%;
     padding: 18px;
     color: white;
 }
@@ -144,6 +144,7 @@ body{
 .sim:hover {
     background-color: rgb(56, 56, 56);
 }
+
 
 .bottom-bar{
     background-color: #000000;
@@ -162,4 +163,75 @@ body{
 .link{
     color: rgb(157, 196, 255);
     text-decoration: none;
+}
+
+.articles {
+    background-color: #005aad;
+    color: #f0f0f0;
+    border:#00000000;
+    font-size: 30px;
+    position: absolute;
+    top: 0;
+    left: 20%;
+    right: 60%;
+    padding: 18px;
+}
+
+.articles:hover {
+    background-color: rgb(0, 114, 190);
+    color: #ffffff;
+}
+
+.settings{
+    background-color: #000000;
+    border:#00000000;
+    font-size: 30px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 80%;
+    padding: 18px;
+    color: white;
+}
+
+.settings:hover {
+    background-color: rgb(56, 56, 56);
+}
+
+.learn-title{
+    margin: 0;
+    background-image: url(images/no_plastic_4.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    font-size: 100px;
+    color: rgb(0, 84, 139);
+    font-family: sans-serif;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+}
+
+.learn-content{
+    padding: 20px;
+    font-size: 30px;
+    color: rgb(202, 255, 226);
+    font-family: sans-serif;
+    background-color:#0000005a;
+    border: 5px solid rgb(56, 136, 255);
+    background-image: url(images/no_plastic_4.jpg);
+    background-size: cover;
+    width: auto;
+    height: 600px;
+    background-blend-mode: overlay;
+}
+
+.learn-button{
+    color: #96f8ff;
+    background-color: #ffffff57;
+    border: 5px solid rgb(56, 136, 255);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    font-size: 20px;
 }

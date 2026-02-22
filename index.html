@@ -4,14 +4,17 @@
         <link rel="stylesheet" href="style.css">
         <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
         <script src="script.js"></script>
+        <script src="settings.js"></script>
         <script src="sim.js"></script>
     </head>
     
     <body>
         <div class="top-bar">
             <button class = "main" onclick = "switchTab('Menu')">WildSim</button>
-            <button class = "sub" onclick = "switchTab('donate')">Donate</button>
+            <button class = "donations" onclick = "switchTab('donate')">Donate</button>
             <button class ="sim" onclick = "switchTab('sim')">Sim</button>
+            <button class = "articles" onclick = "switchTab('learn')">Learn More</button>
+            <button class = "settings" onclick = "switchTab('settings')">Settings</button>
         </div>
 
         <div class="menu">
@@ -31,12 +34,30 @@
                 <p>By donating, you are helping to fund research and conservation projects that protect wildlife and ecosystems.</p>
                 <p>It can help clean up microplastics and reduce pollution in the ocean, while also future-proofing any pollution we make in the future.</p>
             </div>
-            <!-- Fix Grammar ^^^^^ -->
             <button onclick = "donate()" class = "donate-button">Donate Now!</button>
         </div>
 
+        <div class = "learn hidden">
+            <h1 class = "learn-title">Learn More</h1>
+            <div class = "learn-content">
+                <p>Learn more about how pollution affects wildlife and ecosystems.</p>
+
+                <div class = "learn-button">
+                    <p>National Geographic article on plastic pollution and how microplastics can affect the health of us, animals, and the enviroment:</p>
+                    <a href = "https://www.nationalgeographic.com/environment/article/plastic-pollution" class = "link">National Geographic: Plastic Pollution</a>
+                </div>
+                <div class = "learn-button">
+                    <p>National Geographic article on air pollution and how it can cause diseases, damage organs, cause acid rain, etc.:</p>
+                    <a href = "https://education.nationalgeographic.org/resource/air-pollution/" class = "link">National Geographic: Air Pollution</a>
+                </div>
+                <div class = "learn-button">
+                    <p>Earth.org article showing the causes and effects of natural and artificial oil spills:</p>
+                    <a href = "https://earth.org/how-do-oil-spills-affect-the-environment/" class = "link">Earth.org: Oil Spills</a>
+                </div>
+            </div>
+        </div>
         <div class = "bottom-bar">
-            <p>Made for EMPHackfest 2026. Source code can be found on <a href="https://github.com/Kenney4237" class = "link">GitHub</a>.</p>
+            <p>Made for EMPHackfest 2026. Source code can be found on <a href="https://github.com/Kenney4237/EMPHackfest2026" class = "link">GitHub</a>.</p>
         </div>
     </body>
 </html>
