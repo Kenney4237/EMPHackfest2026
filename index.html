@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+        <script src="script.js"></script>
+        <script src="sim.js"></script>
+    </head>
+    
+    <body>
+        <div class="top-bar">
+            <button class = "main" onclick = "switchTab('Menu')">WildSim</button>
+            <button class = "sub" onclick = "switchTab('donate')">Donate</button>
+            <button class ="sim" onclick = "switchTab('sim')">Sim</button>
+        </div>
+
+        <div class="menu">
+            <h1 class = "menu-title">Welcome to WildSim</h1>
+            <div class = "menu-content">
+                <p>This is a simulation to show how pollution can affect wildlife.</p>
+                <p>We are solving problems like people littering, landfills dumping trash into oceans, and how this causes microplastics in the ocean. We are learning how it is affecting marine wildlife such as fish, turtles, seabirds, and coral reefs.</p>
+                <p>We use this simulation to model how actions like pollution and littering cause damage to the enviorment, while also showing the positive impact of conservation efforts.</p>
+                <p>There is a donation page to support our conservation efforts.</p>
+            </div>
+        </div>
+
+        <div class="donate hidden">
+            <h1 class="donate-title">Donations</h1>
+            <div class="donate-content">
+                <p>Help support cleanup and conservation efforts!</p>
+                <p>By donating, you are helping to fund research and conservation projects that protect wildlife and ecosystems.</p>
+                <p>It can help clean up microplastics and reduce pollution in the ocean, while also future-proofing any pollution we make in the future.</p>
+            </div>
+            <!-- Fix Grammar ^^^^^ -->
+            <button onclick = "donate()" class = "donate-button">Donate Now!</button>
+        </div>
+
+        <div class = "bottom-bar">
+            <p>Made for EMPHackfest 2026. Source code can be found on <a href="https://github.com/Kenney4237" class = "link">GitHub</a>.</p>
+        </div>
+    </body>
+</html>
+
